@@ -8,7 +8,7 @@
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
 
-  <Icon>https://cdn.mtmt.tech/logo-r.png</Icon>
+  <Icon>https://raw.githubusercontent.com/baofeidyz/unraid-template-mtphotos/main/icons/mtphotos-insightface-api-icon.png</Icon>
   <WebUI>http://[IP]:[PORT:8066]/</WebUI>
   <TailscalePort>8066</TailscalePort>
 
